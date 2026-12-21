@@ -101,8 +101,8 @@
 <style>
   :root{
     --navy-0:#0F2340;
-    --navy-1:#EEF1F6;
-    --navy-2:#DCE1EA;
+    --navy-1:#E6EEF9;
+    --navy-2:#DCE7F5;
     --navy-glow:#FFFFFF;
     --gold-1:#B8892F;
     --gold-2:#8A6420;
@@ -115,7 +115,7 @@
   html{scroll-behavior:smooth;}
   body{
     margin:0;
-    background:#FFFFFF;
+    background:#EEF3FB;
     background-attachment:fixed;
     color:var(--text);
     font-family:'Inter',sans-serif;
@@ -190,7 +190,7 @@
 
   /* ejes condensed */
   .ejes{ display:grid; gap:10px; }
-  .eje{ background:#EEF1F6; border:1px solid var(--line); padding:20px 24px; display:flex; gap:16px; align-items:baseline; }
+  .eje{ background:#FFFFFF; border:1px solid var(--line); padding:20px 24px; display:flex; gap:16px; align-items:baseline; }
   
   .eje .n{ font-family:'IBM Plex Mono',monospace; font-size:15.5px; color:var(--gold-2); flex-shrink:0; }
   .eje h3{ font-size:17px; font-family:'Inter',sans-serif; font-weight:600; color:var(--text); display:inline; }
@@ -200,14 +200,14 @@
   .tray-copy{ max-width:640px; margin:0 auto 36px; color:var(--text-dim); font-size:16.5px; text-align:center; }
   .tray-copy strong{ color:var(--text); }
   .mentors{ display:grid; grid-template-columns:repeat(3,1fr); gap:10px; }
-  .mentor{ background:#EEF1F6; border:1px solid var(--line); padding:18px 14px; text-align:center; }
+  .mentor{ background:#FFFFFF; border:1px solid var(--line); padding:18px 14px; text-align:center; }
   .mentor .n{ font-weight:600; font-size:16.5px; color:var(--text); text-transform:uppercase; letter-spacing:0.02em; }
   .mentor .f{ font-family:'IBM Plex Mono',monospace; font-size:14px; color:var(--text-dim); margin-top:4px; text-transform:uppercase; letter-spacing:0.03em; }
 
   /* diagnostico simple */
   .offer-card{
     max-width:560px; margin:0 auto; text-align:center;
-    border:1px solid var(--line); padding:44px 40px; background:#EEF1F6;
+    border:1px solid var(--line); padding:44px 40px; background:#FFFFFF;
   }
   .offer-grid .offer-card{ max-width:none; display:flex; flex-direction:column; padding:36px 30px; }
   .offer-grid .offer-card p{ text-align:left; }
@@ -223,7 +223,7 @@
 
   /* testimonios */
   .grid-test{ display:grid; grid-template-columns:1fr 1fr; gap:10px; }
-  .test{ background:#EEF1F6; border:1px solid var(--line); padding:24px 22px; display:flex; gap:16px; }
+  .test{ background:#FFFFFF; border:1px solid var(--line); padding:24px 22px; display:flex; gap:16px; }
   .test .avatar{ width:52px; height:52px; border-radius:50%; overflow:hidden; flex-shrink:0; border:1px solid var(--line); }
   .test .avatar img{ width:100%; height:100%; object-fit:cover; }
   .test .body{ flex:1; }
@@ -371,7 +371,7 @@ src="https://www.facebook.com/tr?id=4065911757006473&ev=PageView&noscript=1"
   .ccount{margin-top:20px;text-align:center;color:var(--text-dim);font-size:14px;font-family:'IBM Plex Mono',monospace}
   @media(min-width:900px){.cbtn{display:flex}}
   @media(max-width:760px){.ctrack .test{flex-basis:88%;padding:24px 22px}}
-  .trigger{background:#DCE1EA}
+  .trigger{background:#DCE7F5}
   #diagnostico{background:#FFFFFF}
   #diagnostico .offer-card,.test{background:#FFFFFF}
   .gnav{border-bottom:1px solid var(--line)}
@@ -432,13 +432,13 @@ src="https://www.facebook.com/tr?id=4065911757006473&ev=PageView&noscript=1"
   .ap span{font-size:14.5px;font-weight:600}
   .ap.on{opacity:1}.ap.on img{border-color:#B8892F}
   .ap-ctl{display:flex;align-items:center;gap:14px}
-  .ap-bar{flex:1;height:6px;background:#DCE1EA;border-radius:3px;overflow:hidden;cursor:pointer}
+  .ap-bar{flex:1;height:6px;background:#DCE7F5;border-radius:3px;overflow:hidden;cursor:pointer}
   .ap-bar i{display:block;height:100%;width:0;background:linear-gradient(90deg,#D9B04F,#B8892F)}
   #apTime{font-family:'IBM Plex Mono',monospace;font-size:13px;color:var(--text-dim);min-width:38px;text-align:right}
   .acar{max-width:900px;margin:0 auto;display:flex;align-items:center;gap:10px}
   .actrack{flex:1;display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;padding:6px 2px}
   .actrack::-webkit-scrollbar{display:none}
-  .ac{flex:0 0 calc((100% - 16px)/2);scroll-snap-align:start;box-sizing:border-box;background:#EEF1F6;border:1px solid var(--line);border-radius:6px;padding:26px 24px;min-height:190px}
+  .ac{flex:0 0 calc((100% - 16px)/2);scroll-snap-align:start;box-sizing:border-box;background:#FFFFFF;border:1px solid var(--line);border-radius:6px;padding:26px 24px;min-height:190px}
   .ac .n{font-family:'IBM Plex Mono',monospace;color:var(--gold-2);font-size:14px}
   .ac h3{font-family:Inter,sans-serif;font-weight:700;font-size:20px;color:var(--text);margin:8px 0 10px}
   .ac p{margin:0;color:var(--text-dim);font-size:16.5px;line-height:1.5}
@@ -457,6 +457,22 @@ src="https://www.facebook.com/tr?id=4065911757006473&ev=PageView&noscript=1"
   .trigger .q{margin:0 auto}
   .ac h3,.eje h3,.au-t b{font-family:Inter,sans-serif!important;font-weight:700!important;font-size:22px!important;color:var(--text)!important}
   .fl-tag{font-size:20px!important}
+  /* títulos dorados (prueba 21/12) */
+  .hero h1,.section-head h2,.trigger .q,.payalt h3{background:linear-gradient(180deg,#D9B35A 0%,#B8892F 48%,#8A6420 100%);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;color:transparent!important}
+  /* imagen del hero: compu + celu */
+  .hmock{position:relative;max-width:560px;margin:46px auto 0;padding-bottom:6px}
+  .hm-tag{position:absolute;top:-16px;left:14px;z-index:3;background:#0F2340;color:#E8D299;border:1.5px solid #B8892F;border-radius:6px;padding:6px 14px;font-family:'IBM Plex Mono',monospace;font-size:12.5px;font-weight:600;letter-spacing:.1em;text-transform:uppercase}
+  .hm-lap{width:84%}
+  .hm-scr{background:#0F2340;border:9px solid #0F2340;border-bottom-width:11px;border-radius:12px 12px 4px 4px;box-shadow:0 14px 34px rgba(15,35,64,.28);overflow:hidden}
+  .hm-scr img{display:block;width:100%;height:auto;border-radius:3px}
+  .hm-base{height:12px;margin:0 -5%;background:linear-gradient(180deg,#D9DFE8,#AEB8C7);border-radius:0 0 14px 14px;box-shadow:0 6px 14px rgba(15,35,64,.22)}
+  .hm-ph{position:absolute;right:0;bottom:-8px;width:27%;background:#0F2340;border:6px solid #0F2340;border-radius:22px;box-shadow:0 14px 32px rgba(15,35,64,.38);overflow:hidden}
+  .hm-ph img{display:block;width:100%;height:auto;border-radius:16px}
+  @media(min-width:900px){
+    .hero{grid-template-columns:1.05fr 1fr!important;gap:40px!important;align-items:center}
+    .hmock{margin:0 0 0 auto;max-width:520px}
+  }
+  .section-head h2::after{content:'';display:block;width:64px;height:2px;margin:14px auto 0;background:linear-gradient(90deg,transparent,#B8892F,transparent)}
   @media(max-width:700px){.hero h1,.section-head h2,.trigger .q,.offer-grid .offer-card h3,.payalt h3{font-size:30px!important}.ac h3,.eje h3{font-size:20px!important}.fl-tag{font-size:18px!important}}
   html body .offer-grid .offer-card.tier-1 h3,html body .offer-grid .offer-card.tier-3 h3{font-family:'Playfair Display',serif!important;font-weight:700!important;letter-spacing:0!important;font-size:clamp(30px,4.4vw,42px)!important;color:var(--text)!important}
   @media(max-width:700px){html body .offer-grid .offer-card.tier-1 h3,html body .offer-grid .offer-card.tier-3 h3{font-size:30px!important}}
@@ -481,6 +497,11 @@ src="https://www.facebook.com/tr?id=4065911757006473&ev=PageView&noscript=1"
     <h1>Cambiá tu vida y con ella tus resultados</h1>
     <p class="sub">Es para vos si querés cambiar tu vida, tu economía, tus vínculos, tu profesión, tu negocio o tu empresa.</p>
     <a class="cta" href="#diagnostico" onclick="if(window.fbq)fbq('trackCustom','CTAHero',{content_name:'Consultoria'});">Ver el servicio</a>
+  </div>
+  <div class="hmock" aria-hidden="true">
+    <span class="hm-tag">Mentoría uno a uno</span>
+    <div class="hm-lap"><div class="hm-scr"><img src="img/hero-compu.webp" alt="" width="1000" height="563" loading="eager"></div><div class="hm-base"></div></div>
+    <div class="hm-ph"><img src="img/hero-celu.webp" alt="" width="420" height="747" loading="eager"></div>
   </div>
 </header>
 
