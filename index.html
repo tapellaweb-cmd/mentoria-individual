@@ -622,6 +622,153 @@ h1,h2,h3,.section-head h2{color:#0F2340!important;-webkit-text-fill-color:curren
 .consulta-box{max-width:620px!important;margin:10px auto 40px!important;padding:30px 28px!important;background:#fff!important;border:2px solid #C08A00;outline:1px solid rgba(192,138,0,.5);outline-offset:5px}
 @media(max-width:700px){.consulta-box{margin:10px 18px 36px!important}}
 </style>
+<style>/* Pulido escritorio 22/12 */
+.hero p.sub,.ac p,.sqgrid p,.biox p,.offer-card p:not(.mono){color:#26364F!important}
+.biox p{text-align:left}
+.biox ul li{display:flex;align-items:center;gap:14px}
+.chk{flex:0 0 12px;width:12px;height:12px;background:#B07C00;transform:rotate(45deg)}
+section .section-head .eyebrow{display:none!important}
+.cta{min-height:56px;display:inline-flex!important;align-items:center;justify-content:center;padding:0 40px!important;font-size:17px!important}
+.hero .cta{min-height:62px;padding:0 48px!important;font-size:18px!important}
+.footer p[style*="12px"]{font-size:15px!important;opacity:.85!important}
+@media(min-width:900px){
+ .acar{max-width:1040px!important}
+ .actrack{column-gap:28px!important;row-gap:28px!important}
+ .ac{background:#fff!important;border:1px solid #E6DCC3!important;border-top:3px solid #B07C00!important;padding:30px 30px 28px!important;box-shadow:0 10px 30px rgba(15,35,64,.06)}
+}
+</style>
+<style>/* Modelo Robin Sharma — solo computadora 22/12 */
+@media(min-width:900px){
+ header.hero{max-width:none!important;margin:0!important;position:relative;min-height:calc(100vh - 56px);display:flex!important;align-items:center;padding:80px 0 80px max(6vw,calc((100vw - 1160px)/2))!important;background:#0B1A30!important;overflow:hidden;border:0!important}
+ header.hero>div{position:relative;z-index:3;max-width:600px}
+ header.hero h1{font-size:clamp(54px,5.4vw,86px)!important;line-height:1.04!important;max-width:600px!important}
+ header.hero p.sub{color:#D3DCE8!important;font-size:20px!important;max-width:520px!important;margin-top:28px!important}
+ header.hero .cta{background:#C9A24A!important;color:#0B1A30!important;border:0!important;margin-top:40px}
+ header.hero .cta:hover{background:#DDB75C!important}
+ .hport{position:absolute!important;right:0;top:0;bottom:0;width:58%!important;margin:0!important;z-index:1;max-width:none!important}
+ .hport::before{display:none!important}
+ .hport picture,.hport img{display:block;width:100%!important;height:100%!important;object-fit:cover;object-position:center 25%;border:0!important;box-shadow:none!important}
+ .hport::after{content:'';position:absolute;inset:0;background:linear-gradient(90deg,#0B1A30 0%,rgba(11,26,48,.85) 18%,rgba(11,26,48,.15) 55%,rgba(11,26,48,0) 75%),linear-gradient(0deg,rgba(11,26,48,.55) 0%,rgba(11,26,48,0) 35%)}
+ body>section{padding:120px 0!important}
+ section:has(.acar) .wrap,section:has(.sqgrid) .wrap,.biox{display:grid!important;grid-template-columns:minmax(0,380px) minmax(0,1fr);column-gap:72px;align-items:start;max-width:1160px!important;text-align:left!important}
+ section:has(.acar) .section-head,section:has(.sqgrid) .section-head,.biox .section-head{grid-row:1 / span 6;text-align:left!important;margin:0!important;position:sticky;top:110px}
+ section:has(.acar) .section-head h2,section:has(.sqgrid) .section-head h2,.biox .section-head h2{font-size:clamp(40px,3.8vw,56px)!important;text-align:left!important}
+ section:has(.acar) .section-head h2::after,section:has(.sqgrid) .section-head h2::after,.biox .section-head h2::after{margin:22px 0 0!important;width:90px!important;background:#B07C00!important}
+ section:has(.acar) .wrap>*:not(.section-head),section:has(.sqgrid) .wrap>*:not(.section-head),.biox>*:not(.section-head){grid-column:2}
+ .acar{max-width:none!important;margin:0!important}
+ .sqgrid{margin:0!important;max-width:none!important}
+ .biox ul{margin:28px 0 0!important}
+ .biox p{font-size:19px!important}
+ #diagnostico{background:#0B1A30!important}
+ #diagnostico .section-head h2{color:#F3EBDD!important;-webkit-text-fill-color:#F3EBDD!important}
+ #diagnostico .eyebrow{display:none!important}
+ .hport img{-webkit-mask-image:linear-gradient(90deg,transparent 0%,rgba(0,0,0,.35) 14%,#000 42%);mask-image:linear-gradient(90deg,transparent 0%,rgba(0,0,0,.35) 14%,#000 42%)}
+ .hport::after{z-index:2;display:block!important;pointer-events:none}
+ section:has(.acar) .actrack{grid-template-columns:1fr!important;row-gap:20px!important}
+}
+</style>
+<style>/* Modelo Robin Sharma — celular 22/12 */
+@media(max-width:899px){
+ header.hero{background:#0B1A30!important;display:flex!important;flex-direction:column;padding:0 0 56px!important;margin:0!important;max-width:none!important;border:0!important}
+ .hport{order:-1;width:100%!important;max-width:none!important;margin:0!important;position:relative}
+ .hport::before{display:none!important}
+ .hport img{width:100%!important;height:auto;border:0!important;box-shadow:none!important;-webkit-mask-image:linear-gradient(180deg,#000 55%,transparent 100%);mask-image:linear-gradient(180deg,#000 55%,transparent 100%)}
+ header.hero>div{padding:0 24px!important;margin-top:-70px;position:relative;z-index:2}
+ header.hero h1{font-size:40px!important;line-height:1.08!important}
+ header.hero p.sub{color:#D3DCE8!important}
+ header.hero .cta{background:#C9A24A!important;color:#0B1A30!important;border:0!important;width:100%;margin-top:30px}
+ #diagnostico{background:#0B1A30!important}
+ #diagnostico .section-head h2{color:#F3EBDD!important;-webkit-text-fill-color:#F3EBDD!important}
+ #diagnostico .eyebrow{display:none!important}
+ section:has(.acar) .section-head,section:has(.sqgrid) .section-head,.biox .section-head{text-align:left!important}
+ section:has(.acar) .section-head h2,section:has(.sqgrid) .section-head h2,.biox .section-head h2{text-align:left!important;font-size:36px!important}
+ section:has(.acar) .section-head h2::after,section:has(.sqgrid) .section-head h2::after,.biox .section-head h2::after{margin:18px 0 0!important;width:80px!important;background:#B07C00!important}
+}
+</style>
+<style>/* Fondos claros en azul suave 22/12 */
+body{background:#F4F8FE!important}
+body>section{background:#F4F8FE!important}
+body>section:nth-of-type(odd){background:#E6EFFB!important}
+.trigger{background:#DCE8F8!important}
+.gracias,.footer{background:#E6EFFB!important}
+</style>
+<style>/* Degradados azules 22/12 */
+body>section.trigger{background:linear-gradient(180deg,#F4F8FE 0%,#CFDFF5 100%)!important}
+body>section:has(.biox){background:linear-gradient(90deg,#D3E2F6 0%,#EAF1FB 45%,#F7FAFE 100%)!important}
+body>section#diagnostico{background:linear-gradient(160deg,#0B1A30 0%,#132A4D 55%,#1F3E6B 100%)!important}
+body>section#diagnostico .section-head h2{background:linear-gradient(180deg,#A06E00 0%,#B98500 40%,#D3A42E 55%,#B98500 70%,#A06E00 100%)!important;-webkit-background-clip:text!important;background-clip:text!important;-webkit-text-fill-color:transparent!important;color:transparent!important}
+</style>
+<style>/* Título rotativo 22/12 */
+.hero h1 .rot{display:grid}
+.hero h1 .rot>span{grid-area:1/1;opacity:0;transition:opacity .9s ease;background:linear-gradient(180deg,#A06E00 0%,#B98500 40%,#D3A42E 55%,#B98500 70%,#A06E00 100%);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+.hero h1 .rot>span.on{opacity:1}
+.hero h1{background:none!important;-webkit-text-fill-color:initial!important}
+body>section#diagnostico .section-head h2{font-size:clamp(44px,5.2vw,66px)!important}
+.biox ul li{font-size:21px!important;line-height:1.4!important;margin:16px 0!important}
+.biox ul .chk{flex-basis:14px;width:14px;height:14px}
+@media(max-width:899px){.biox ul li{font-size:19px!important}}
+</style>
+<script>
+document.addEventListener('DOMContentLoaded',function(){
+ var r=document.querySelectorAll('.hero h1 .rot>span'),i=0;
+ if(r.length<2||matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+ setInterval(function(){r[i].classList.remove('on');i=(i+1)%r.length;r[i].classList.add('on');},3200);
+});
+</script>
+<style>/* Fotos que rotan 22/12 */
+.hport .hp{display:block;transition:opacity 2.2s ease}
+.hport .hp:not(:first-child){position:absolute;left:0;top:0;width:100%;height:100%}
+.hport .hp:not(.on){opacity:0}
+@media(max-width:899px){.hport .hp:not(:first-child) img{height:auto!important}}
+</style>
+<style>/* Historia estilo Robin Sharma 22/12 */
+body>section.bio-split{background:#0B1A30!important;padding:0!important;display:grid;grid-template-columns:1fr 1fr;align-items:stretch}
+.biofoto{margin:0;min-height:100%}
+.biofoto img{width:100%;height:100%;object-fit:cover;object-position:40% center;display:block}
+section.bio-split .biox{display:block!important;max-width:640px!important;margin:0!important;padding:110px 7vw 110px 6vw!important;text-align:left!important}
+section.bio-split .biox .section-head{position:static!important;margin:0 0 34px!important}
+section.bio-split .biox .section-head h2{color:#F3EBDD!important;-webkit-text-fill-color:#F3EBDD!important;font-size:clamp(40px,4vw,58px)!important}
+section.bio-split .biox p{color:#D3DCE8!important}
+section.bio-split .biox ul,section.bio-split .biox ul li{color:#F3EBDD!important}
+section.bio-split .chk{background:#C9A24A}
+@media(max-width:899px){
+ body>section.bio-split{grid-template-columns:1fr}
+ .biofoto img{height:440px}
+ section.bio-split .biox{padding:56px 24px!important;max-width:none!important}
+}
+</style>
+<script>
+document.addEventListener('DOMContentLoaded',function(){
+ var p=document.querySelectorAll('.hport .hp'),i=0;
+ if(p.length<2||matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+ setInterval(function(){p[i].classList.remove('on');i=(i+1)%p.length;p[i].classList.add('on');},5000);
+});
+</script>
+<style>/* Foto en Qué va a ocurrir 22/12 */
+.qfoto{margin:36px 0 0;border-top:3px solid #C9A24A}
+.qfoto img{width:100%;height:auto;display:block}
+@media(max-width:899px){.qfoto{margin:24px 0 8px}}
+</style>
+<style>/* Qué va a ocurrir igual que historia 22/12 */
+section.q-split .biofoto img{object-position:84% center}
+body>section.q-split{background:#F4F6FA!important}
+section.q-split .biox .section-head h2{color:#0F2340!important;-webkit-text-fill-color:#0F2340!important}
+section.q-split .biox p{color:#3A4A63!important}section.q-split .biox p b{color:#0F2340!important}
+</style>
+<style>/* Qué va a ocurrir más compacto 22/12 */
+@media(min-width:900px){section.q-split .biox{max-width:none!important;padding:64px 5vw 64px 4vw!important}section.q-split .biox .section-head{margin:0 0 22px!important}}
+</style>
+<style>/* Historia más baja para que la foto no se estire 22/12 */
+@media(min-width:900px){body>section.bio-split:not(.q-split){grid-template-columns:5fr 7fr}body>section.bio-split:not(.q-split) .biox{max-width:none!important;padding:64px 5vw 64px 4vw!important}}
+</style>
+<style>/* Degradado azul en foto de historia 22/12 */
+body>section.bio-split:not(.q-split) .biofoto{position:relative}
+body>section.bio-split:not(.q-split) .biofoto::after{content:'';position:absolute;inset:0;pointer-events:none;background:linear-gradient(90deg,rgba(11,26,48,0) 45%,rgba(11,26,48,.55) 75%,#0B1A30 100%)}
+@media(max-width:899px){body>section.bio-split:not(.q-split) .biofoto::after{background:linear-gradient(180deg,rgba(11,26,48,0) 50%,rgba(11,26,48,.6) 80%,#0B1A30 100%)}}
+</style>
+<style>/* Voces: fotos siempre redondas 22/12 */
+.ap{min-width:0}.ap img{max-width:100%!important;height:auto!important;aspect-ratio:1/1;flex-shrink:0}
+</style>
 </head>
 <body>
 
@@ -631,11 +778,11 @@ h1,h2,h3,.section-head h2{color:#0F2340!important;-webkit-text-fill-color:curren
 <header class="hero wrap">
   <div>
     <span class="eyebrow"><span class="spark"><svg width="14" height="14" viewBox="0 0 24 24"><path d="M12 0 L14.2 9.8 L24 12 L14.2 14.2 L12 24 L9.8 14.2 L0 12 L9.8 9.8 Z"/></svg></span>Mentoría uno a uno</span>
-    <h1>Transformá tu vida y tus resultados</h1>
+    <h1 aria-label="Transformá tu vida. Potenciá tus resultados. Liderá tu negocio o empresa."><span class="rot" aria-hidden="true"><span class="on">Transformá tu vida</span><span>Potenciá tus resultados</span><span>Liderá tu negocio o empresa</span></span></h1>
     <p class="sub">Es para vos si querés cambiar tu carrera profesional, tu negocio, el liderazgo y los resultados de tu empresa. Creá tu vida excepcional.</p>
     <a class="cta" href="#diagnostico" onclick="if(window.fbq)fbq('trackCustom','CTAHero',{content_name:'Consultoria'});">Ver el servicio</a>
   </div>
-  <figure class="hport"><img src="img/hero-retrato-21.webp?c" alt="Jorge Tapella" width="800" height="1000" loading="eager"></figure>
+  <figure class="hport"><picture class="hp on"><source media="(min-width:900px)" srcset="img/hero-rs.webp"><img src="img/hero-retrato-21.webp?c" alt="Jorge Tapella" width="800" height="1000" loading="eager"></picture><picture class="hp"><source media="(min-width:900px)" srcset="img/hero-rs-126.webp"><img src="img/hero-retrato-126.webp" alt="" width="800" height="1000" loading="lazy"></picture><picture class="hp"><source media="(min-width:900px)" srcset="img/hero-rs-238.webp"><img src="img/hero-retrato-238.webp" alt="" width="800" height="1000" loading="lazy"></picture></figure>
 </header>
 
 <section class="trigger">
@@ -651,18 +798,19 @@ h1,h2,h3,.section-head h2{color:#0F2340!important;-webkit-text-fill-color:curren
     <div class="section-head center">
       <h2>4 áreas que vas a cambiar</h2>
     </div>
-    <div class="acar"><button class="acb" id="aprev" aria-label="Anterior">‹</button><div class="actrack" id="actrack"><div class="ac"><span class="n">01</span><h3>Tu profesión, tu negocio, tu empresa</h3><p>Una actividad desgastante es síntoma de un negocio, una profesión o una empresa que no avanza.</p></div><div class="ac"><span class="n">02</span><h3>Tu economía</h3><p>Es el síntoma real de cuáles son las decisiones que estás tomando. Y eso depende de vos.</p></div><div class="ac"><span class="n">03</span><h3>Tus vínculos</h3><p>Un entorno te potencia o te sabotea. Un entorno adecuado depende de tu decisión y tu liderazgo.</p></div><div class="ac"><span class="n">04</span><h3>Tu vida</h3><p>Tu vida extraordinaria nace del equilibrio de todas las áreas maestras. ¿Cómo están las tuyas?</p></div></div><button class="acb" id="anext" aria-label="Siguiente">›</button></div>
+    <div class="acar"><button class="acb" id="aprev" aria-label="Anterior">‹</button><div class="actrack" id="actrack"><div class="ac"><span class="n">01</span><h3>Tu profesión, tu negocio, tu empresa</h3><p>Una actividad desgastante es síntoma de un negocio, una profesión o una empresa que no avanza.</p></div><div class="ac"><span class="n">02</span><h3>Tu economía / finanzas</h3><p>Es el síntoma real de cuáles son las decisiones que estás tomando. Y eso depende de vos.</p></div><div class="ac"><span class="n">03</span><h3>Tus vínculos</h3><p>Un entorno te potencia o te sabotea. Un entorno adecuado depende de tu decisión y tu liderazgo.</p></div><div class="ac"><span class="n">04</span><h3>Tu vida</h3><p>Tu vida extraordinaria nace del equilibrio de todas las áreas maestras. ¿Cómo están las tuyas?</p></div></div><button class="acb" id="anext" aria-label="Siguiente">›</button></div>
   </div>
 </section>
-<section>
-  <div class="wrap" style="max-width:760px;text-align:center">
+<section class="bio-split">
+  <figure class="biofoto"><img src="img/bio-radio2-azul.webp?v2" alt="Jorge Tapella en la radio" width="1440" height="1080" loading="lazy"></figure>
+  <div class="wrap biox" style="max-width:820px;text-align:center">
     <div class="section-head center"><span class="eyebrow" style="justify-content:center;">Mi historia</span><h2>Yo también estuve ahí</h2></div>
     <p>Yo también tuve mi negocio, más de 20 años. No solo coordiné un equipo de personas que trabajaba conmigo, sino también equipos de distintos deportes.</p>
     <p>A partir del 2010, decidí incluir el coaching para mejorar varios aspectos de mi ser profesional. Hasta que terminé decidiéndome por cerrar el gimnasio en el 2020 y dedicarme de lleno a la asesoría de personas que buscaban mejorar su vida, sus negocios, sus relaciones.</p>
     <p>Luego me especialicé en líderes y empresarios, actividad que desarrollo hasta el día de hoy.</p>
     <ul style="list-style:none;padding:0;margin:28px auto 0;max-width:520px;text-align:left;font-weight:600;color:var(--text)">
-      <li style="margin:10px 0"><span style="color:var(--gold-2)">✔</span>&nbsp; Más de 21.000 euros invertidos en mentorías y certificaciones internacionales.</li>
-      <li style="margin:10px 0"><span style="color:var(--gold-2)">✔</span>&nbsp; Más de 20 años de experiencia.</li>
+      <li style="margin:10px 0"><span class="chk"></span>Más de 21.000 euros invertidos en mentorías y certificaciones internacionales.</li>
+      <li style="margin:10px 0"><span class="chk"></span>Más de 20 años de experiencia.</li>
     </ul>
   </div>
 </section>
@@ -676,13 +824,13 @@ h1,h2,h3,.section-head h2{color:#0F2340!important;-webkit-text-fill-color:curren
     <div class="car">
       <button class="cbtn" id="cprev" aria-label="Anterior">‹</button>
       <div class="ctrack" id="ctrack">
-      <div class="test"><div class="avatar"><picture><source srcset="img/gabriela.webp" type="image/webp"><img src="img/gabriela.jpg" alt="Gabriela" width="104" height="104" loading="lazy" decoding="async"></picture></div><div class="body"><p class="quote">"Me hizo cuestionar mi sistema de creencias para alcanzar un camino hacia mis metas. Hizo que modificara mi paradigma."</p><div class="who mono">GABRIELA<span class="role">Empresaria maderera · 400 empleados · La Plata</span></div></div></div>
-      <div class="test"><div class="avatar"><picture><source srcset="img/martin.webp" type="image/webp"><img src="img/martin.jpg" alt="Martín" width="104" height="104" loading="lazy" decoding="async"></picture></div><div class="body"><p class="quote">"Me ha ayudado a avanzar mucho en poco tiempo. Atravesé pruebas donde salí airoso con su apoyo. Un profesional con todas las letras."</p><div class="who mono">MARTÍN<span class="role">Empresario PyME · Seguridad industrial · 25 emp. · Rosario</span></div></div></div>
-      <div class="test"><div class="avatar"><picture><source srcset="img/javier.webp" type="image/webp"><img src="img/javier.jpg" alt="Javier" width="104" height="104" loading="lazy" decoding="async"></picture></div><div class="body"><p class="quote">"Estoy muy entusiasmado con los avances. Explorando nuevos roles, y caminando sin correr."</p><div class="who mono">JAVIER<span class="role">Empresario PyME gastronómico · 15 emp. · Neuquén</span></div></div></div>
-      <div class="test"><div class="avatar"><picture><source srcset="img/fernan.webp" type="image/webp"><img src="img/fernan.jpg" alt="Fernán" width="104" height="104" loading="lazy" decoding="async"></picture></div><div class="body"><p class="quote">"He tomado decisiones importantes. Y aún tengo que seguir adelante con el proceso."</p><div class="who mono">FERNÁN<span class="role">Veterinaria, tambo y ganadería · Más de 5 emp. · Córdoba</span></div></div></div>
-      <div class="test"><div class="avatar"><picture><source srcset="img/esteban.webp" type="image/webp"><img src="img/esteban.jpg" alt="Esteban" width="104" height="104" loading="lazy" decoding="async"></picture></div><div class="body"><p class="quote">"Me ayudó a ver y reconocer dónde estaba mi problema. Lo recomiendo para quien esté estancado y quiera progresar."</p><div class="who mono">ESTEBAN<span class="role">Empresario PyME textil · 3 emp. · Buenos Aires</span></div></div></div>
-      <div class="test"><div class="avatar"><picture><source srcset="img/claudio.webp" type="image/webp"><img src="img/claudio.jpg" alt="Claudio" width="104" height="104" loading="lazy" decoding="async"></picture></div><div class="body"><p class="quote">"He avanzado un montón, no me imaginaba salir de la operatividad. No me daba cuenta al estar sumergido ahí, y como siempre funcionó así."</p><div class="who mono">CLAUDIO<span class="role">Industria y comercialización avícola · 10 emp. · San Rafael</span></div></div></div>
-      <div class="test"><div class="avatar"><picture><source srcset="img/silvia.webp" type="image/webp"><img src="img/silvia.jpg" alt="Silvia" width="104" height="104" loading="lazy" decoding="async"></picture></div><div class="body"><p class="quote">"Un proceso intenso y profundo, y digo que fue bárbaro. Superé bloqueos y puse en marcha mi estudio."</p><div class="who mono">SILVIA<span class="role">Arquitecta · Estudio propio · Empleado y contratistas - Neuquén</span></div></div></div>
+      <div class="test"><div class="avatar"><picture><source srcset="img/gabriela.webp" type="image/webp"><img src="img/gabriela.jpg?v2" alt="Gabriela" width="104" height="104" loading="lazy" decoding="async"></picture></div><div class="body"><p class="quote">"Me hizo cuestionar mi sistema de creencias para alcanzar un camino hacia mis metas. Hizo que modificara mi paradigma."</p><div class="who mono">GABRIELA<span class="role">Empresaria maderera · 400 empleados · La Plata</span></div></div></div>
+      <div class="test"><div class="avatar"><picture><source srcset="img/martin.webp" type="image/webp"><img src="img/martin.jpg?v2" alt="Martín" width="104" height="104" loading="lazy" decoding="async"></picture></div><div class="body"><p class="quote">"Me ha ayudado a avanzar mucho en poco tiempo. Atravesé pruebas donde salí airoso con su apoyo. Un profesional con todas las letras."</p><div class="who mono">MARTÍN<span class="role">Empresario PyME · Seguridad industrial · 25 emp. · Rosario</span></div></div></div>
+      <div class="test"><div class="avatar"><picture><source srcset="img/javier.webp" type="image/webp"><img src="img/javier.jpg?v2" alt="Javier" width="104" height="104" loading="lazy" decoding="async"></picture></div><div class="body"><p class="quote">"Estoy muy entusiasmado con los avances. Explorando nuevos roles, y caminando sin correr."</p><div class="who mono">JAVIER<span class="role">Empresario PyME gastronómico · 15 emp. · Neuquén</span></div></div></div>
+      <div class="test"><div class="avatar"><picture><source srcset="img/fernan.webp" type="image/webp"><img src="img/fernan.jpg?v2" alt="Fernán" width="104" height="104" loading="lazy" decoding="async"></picture></div><div class="body"><p class="quote">"He tomado decisiones importantes. Y aún tengo que seguir adelante con el proceso."</p><div class="who mono">FERNÁN<span class="role">Veterinaria, tambo y ganadería · Más de 5 emp. · Córdoba</span></div></div></div>
+      <div class="test"><div class="avatar"><picture><source srcset="img/esteban.webp" type="image/webp"><img src="img/esteban.jpg?v2" alt="Esteban" width="104" height="104" loading="lazy" decoding="async"></picture></div><div class="body"><p class="quote">"Me ayudó a ver y reconocer dónde estaba mi problema. Lo recomiendo para quien esté estancado y quiera progresar."</p><div class="who mono">ESTEBAN<span class="role">Empresario PyME textil · 3 emp. · Buenos Aires</span></div></div></div>
+      <div class="test"><div class="avatar"><picture><source srcset="img/claudio.webp" type="image/webp"><img src="img/claudio.jpg?v2" alt="Claudio" width="104" height="104" loading="lazy" decoding="async"></picture></div><div class="body"><p class="quote">"He avanzado un montón, no me imaginaba salir de la operatividad. No me daba cuenta al estar sumergido ahí, y como siempre funcionó así."</p><div class="who mono">CLAUDIO<span class="role">Industria y comercialización avícola · 10 emp. · San Rafael</span></div></div></div>
+      <div class="test"><div class="avatar"><picture><source srcset="img/silvia.webp" type="image/webp"><img src="img/silvia.jpg?v2" alt="Silvia" width="104" height="104" loading="lazy" decoding="async"></picture></div><div class="body"><p class="quote">"Un proceso intenso y profundo, y digo que fue bárbaro. Superé bloqueos y puse en marcha mi estudio."</p><div class="who mono">SILVIA<span class="role">Arquitecta · Estudio propio · Empleado y contratistas - Neuquén</span></div></div></div>
       </div>
       <button class="cbtn" id="cnext" aria-label="Siguiente">›</button>
     </div>
@@ -694,14 +842,15 @@ h1,h2,h3,.section-head h2{color:#0F2340!important;-webkit-text-fill-color:curren
   <div class="wrap">
     <div class="section-head center"><span class="eyebrow" style="justify-content:center;">Testimonios</span><h2>En sus propias voces</h2></div>
     <div class="aplayer">
-      <div class="ap-faces"><button class="ap" data-t="0" aria-label="Ir a Martín"><img src="img/martin.jpg" alt="Martín" width="56" height="56"><span>Martín</span></button><button class="ap" data-t="7.1" aria-label="Ir a Claudio"><img src="img/claudio.jpg" alt="Claudio" width="56" height="56"><span>Claudio</span></button><button class="ap" data-t="20.6" aria-label="Ir a Javier"><img src="img/javier.jpg" alt="Javier" width="56" height="56"><span>Javier</span></button><button class="ap" data-t="38.4" aria-label="Ir a Silvia"><img src="img/silvia.jpg" alt="Silvia" width="56" height="56"><span>Silvia</span></button></div>
+      <div class="ap-faces"><button class="ap" data-t="0" aria-label="Ir a Martín"><img src="img/martin.jpg?v2" alt="Martín" width="56" height="56"><span>Martín</span></button><button class="ap" data-t="7.1" aria-label="Ir a Claudio"><img src="img/claudio.jpg?v2" alt="Claudio" width="56" height="56"><span>Claudio</span></button><button class="ap" data-t="20.6" aria-label="Ir a Javier"><img src="img/javier.jpg?v2" alt="Javier" width="56" height="56"><span>Javier</span></button><button class="ap" data-t="38.4" aria-label="Ir a Silvia"><img src="img/silvia.jpg?v2" alt="Silvia" width="56" height="56"><span>Silvia</span></button></div>
       <div class="ap-ctl"><button class="au-b" id="apPlay" aria-label="Escuchar los testimonios">▶</button><div class="ap-bar"><i id="apFill"></i></div><span id="apTime">1:02</span></div>
     </div>
   </div>
 </section>
 
-<section>
-  <div class="wrap">
+<section class="bio-split q-split">
+  <figure class="biofoto"><img src="img/bio-charla-azul.webp?v3" alt="Jorge Tapella dando una charla" width="1490" height="1252" loading="lazy"></figure>
+  <div class="wrap biox">
     <div class="section-head center"><h2>¿Qué va a ocurrir?</h2></div>
     <div class="sqgrid"><div class="fl-box sq s1"><span class="fl-tag">En el primer mes</span><p>Empezás a ver todo lo que venís arrastrando y que no habías notado. Cargas y energía que te postergan y boicotean tanto a vos como a tu negocio, profesión, tus relaciones, y no habías reparado en ello. Empieza a aparecer la calma.</p></div><div class="fl-box sq s2"><span class="fl-tag">Después</span><p>Te empiezan a mirar distinto. Se acercan personas nuevas, empiezan a fluir ideas nuevas, te empiezan a valorar de otra manera y vos te sentís en otro lugar. Todo lo que no te era útil empieza a quedar de lado, alejándose de tu vida sin decir palabra.</p></div><div class="fl-box sq s4"><span class="fl-tag">A los 6 meses</span><p><b>Lográs una vida nueva, con todo tu entorno renovado: en las relaciones, en los ingresos, en las actividades, en tu profesión, en tu negocio o en tu empresa.</b></p></div><div class="fl-box sq s3"><span class="fl-tag">A los 3 meses</span><p>Te sentís en coherencia. <b>Empiezan a fluir los resultados, cambia tu energía, tus ingresos, tus negocios, tus relaciones, tus actividades. Llueven nuevas oportunidades y ya sabés que no sos el mismo, tus decisiones empiezan a cambiar diametralmente.</b></p></div></div>
   </div>
@@ -711,7 +860,7 @@ h1,h2,h3,.section-head h2{color:#0F2340!important;-webkit-text-fill-color:curren
   <div class="wrap">
     <div class="section-head center">
       <span class="eyebrow" style="justify-content:center;">Elegí tu plan</span>
-      <h2>Valores de la mentoría individual</h2>
+      <h2>Inversión</h2>
     </div>
     <div class="offer-grid">
       <div class="offer-card tier-1">
@@ -744,7 +893,7 @@ h1,h2,h3,.section-head h2{color:#0F2340!important;-webkit-text-fill-color:curren
         <p><b>3 meses:</b><br>US$ 1.710<br><span class="pa-ars" id="i3m-tr">$2.821.500 ARS</span></p>
       </div>
       <p class="pa-data"><span>Alias en pesos:<br><b>jorgetapella</b></span><span>Alias en dólares:<br><b>jorgetapella.usd</b></span><span>Titular: Jorge Tapella · Brubank</span></p>
-      <a class="cta" href="https://wa.me/5492494549463?text=Hola%20Jorge%2C%20te%20env%C3%ADo%20el%20comprobante%20de%20mi%20transferencia" target="_blank" rel="noopener">Notificar vía WhatsApp →</a>
+      <a class="cta" href="https://wa.me/5492494549463?text=Hola%20Jorge%2C%20te%20env%C3%ADo%20el%20comprobante%20de%20mi%20transferencia" target="_blank" rel="noopener">Notificar vía WhatsApp</a>
     </div>
   </div>
 </section>
