@@ -872,24 +872,25 @@ body>section.bio-split:not(.q-split) .biofoto::after{content:'';position:absolut
     </div>
     <div class="offer-grid">
       <div class="offer-card tier-1">
-        <h3>6 MESES</h3>
-        <p>Sesiones semanales durante 6 meses, uno a uno, con seguimiento estratégico y metas para poner en práctica.</p>
-        <p class="bonus"><b>Regalo</b>Recibirás el curso en video con prácticas de apoyo para que avancemos más rápido en la mentoría.</p>
-        
-        
-        <p class="mono" style="font-size:13px; color:var(--gold-2); letter-spacing:0.04em; text-transform:uppercase; margin-top:18px;">Duración: 6 meses</p>
-        <div class="price"><span class="opt-usd">US$ 3.000</span><span class="opt-ars">$4.950.000 ARS</span></div>
-        <a class="cta" style="margin-top:22px;" href="https://wa.me/5492494549463?text=Hola%20Jorge%2C%20quiero%20comprar%20la%20mentor%C3%ADa%20individual%20de%206%20meses." target="_blank" rel="noopener" onclick="var id=mtGenId(); if(window.fbq)fbq('track','Lead',{content_name:'Mentoría individual 6 meses'},{eventID:id});">Quiero 6 meses</a>
-      </div>
-      <div class="offer-card tier-3">
         <h3>3 MESES</h3>
         <p>Sesiones semanales durante 3 meses, uno a uno, con seguimiento estratégico y metas para poner en práctica.</p>
-        <p class="bonus"><b>Regalo</b>Recibirás el curso en video con prácticas de apoyo para que avancemos más rápido en la mentoría.</p>
+        <p class="bonus"><b>Incluido</b>Recibirás el curso en video con prácticas de apoyo para que avancemos más rápido en la mentoría.</p>
         
         
         <p class="mono" style="font-size:13px; color:var(--gold-2); letter-spacing:0.04em; text-transform:uppercase; margin-top:18px;">Duración: 3 meses</p>
         <div class="price"><span class="opt-usd">US$ 1.800</span><span class="opt-ars" id="i3m-ars">$2.970.000 ARS</span></div>
         <a class="cta" style="margin-top:22px;" href="https://pago.jorgetapella.com.ar/d181b38b" onclick="var id=mtGenId(); if(window.fbq)fbq('track','InitiateCheckout',{content_name:'Mentoría individual 3 meses'},{eventID:id});">Quiero 3 meses</a>
+      </div>
+      <div class="offer-card tier-3">
+        <h3>1 MES</h3>
+        <p style="margin:-6px 0 14px;font-style:italic;color:var(--gold-2);text-align:center">(Diagnóstico e inicio del proceso)</p>
+        <p>Sesiones semanales durante 1 mes, uno a uno, con seguimiento estratégico y metas para poner en práctica.</p>
+        <p class="bonus"><b>Incluido</b>Recibirás el curso en video con prácticas de apoyo para que avancemos más rápido en la mentoría.</p>
+        
+        
+        <p class="mono" style="font-size:13px; color:var(--gold-2); letter-spacing:0.04em; text-transform:uppercase; margin-top:18px;">Duración: 1 mes</p>
+        <div class="price"><span class="opt-usd">US$ 800</span><span class="opt-ars" id="i1m-ars">$1.320.000 ARS</span></div>
+        <a class="cta" style="margin-top:22px;" href="https://pago.jorgetapella.com.ar/individual-1-mes" onclick="var id=mtGenId(); if(window.fbq)fbq('track','InitiateCheckout',{content_name:'Mentoría individual 1 mes'},{eventID:id});">Quiero 1 mes</a>
       </div>
     </div>
   <div class="wrap consulta-box" id="consulta-arriba" style="text-align:center">
@@ -908,8 +909,8 @@ body>section.bio-split:not(.q-split) .biofoto::after{content:'';position:absolut
     <div class="payalt">
       <h3 class="con-linea-h3">Si pagás por transferencia, tenés un 5% de descuento</h3>
       <div class="pa-lines">
-        <p><b>6 meses:</b><br>US$ 2.850<br><span class="pa-ars">$4.702.500 ARS</span></p>
         <p><b>3 meses:</b><br>US$ 1.710<br><span class="pa-ars" id="i3m-tr">$2.821.500 ARS</span></p>
+        <p><b>1 mes:</b><br>US$ 760<br><span class="pa-ars" id="i1m-tr">$1.254.000 ARS</span></p>
       </div>
       <p class="pa-data"><span><b>Alias</b></span><span>Pesos: <b>jorgetapella</b></span><span>Dólares: <b>jorgetapella.usd</b></span><span class="tr-tit">Titular: Jorge Tapella · Brubank</span></p>
       <a class="cta" href="https://wa.me/5492494549463?text=Hola%20Jorge%2C%20te%20env%C3%ADo%20el%20comprobante%20de%20mi%20transferencia" target="_blank" rel="noopener">Avisame por WhatsApp →</a>
@@ -1035,12 +1036,13 @@ document.getElementById('aprev').onclick=function(){step(-1);auto()};document.ge
 auto();})();
 </script>
 <script>
-// Precio de 3 meses en pesos: lo actualiza cada mañana el bot (areas-maestras/precios.json); el de 6 meses queda fijo.
+// Precios en pesos: 3 meses lo actualiza cada mañana el bot (areas-maestras/precios.json); 1 mes también (plan i1m).
 fetch('https://mentoria.jorgetapella.com.ar/precios.json',{cache:'no-store'}).then(r=>r.json()).then(j=>{
   const a=j.planes&&j.planes.i3m&&j.planes.i3m.ars; if(!a)return;
   const f=n=>'$'+n.toLocaleString('es-AR',{maximumFractionDigits:0})+' ARS';
   document.getElementById('i3m-ars').textContent=f(a);
   document.getElementById('i3m-tr').textContent=f(Math.round(a*0.95));
+  const b=j.planes.i1m&&j.planes.i1m.ars; if(b){document.getElementById('i1m-ars').textContent=f(b); document.getElementById('i1m-tr').textContent=f(Math.round(b*0.95));}
 }).catch(()=>{});
 </script>
 </body>
